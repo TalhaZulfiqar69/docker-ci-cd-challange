@@ -31,5 +31,11 @@ jobs:
       - name: Run tests
         run: npm test --if-present -- --coverage
 
+      - name: Check code formatiing
+        run: npm run format:check --if-present
+      
+      - name: Format code
+        run: npm run format --if-present
+
       - name: Build React Application
         run: npm run build
