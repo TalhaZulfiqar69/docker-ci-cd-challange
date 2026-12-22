@@ -33,7 +33,7 @@ jobs:
 
       - name: Check code formatiing
         run: npm run format:check --if-present
-      
+
       - name: Format code
         run: npm run format --if-present
 
